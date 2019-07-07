@@ -1,5 +1,3 @@
-Welcome to the trayectorias-dev-c-c- wiki!
-
 Este proyecto consta de dos partes:
 
 ● C++: La primera parte esta desarrollada en el lenguaje C++, es la encargada
