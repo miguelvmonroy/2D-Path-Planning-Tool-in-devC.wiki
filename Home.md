@@ -17,18 +17,11 @@ ser incluida en
 la parte del programa en C++.
 
 
-<table>
-<center>
-<img src="imagen/imagen1.png" style="width:297px;height:338px">
-</center>
-</table>
+
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen1.png)
 
 
-<table>
-<center>
-<img src="imagen/imagen2.png" style="width:388px;height:343px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen2.png)
 
 A continuación se hará una descripción de las funciones que componen este proyecto, por
 parte      
@@ -116,11 +109,7 @@ interpolación de “X” y “Y”
 llevándose los vectores necesarios y retornando el número
 de datos que se utilizan.
 
-<table>
-<center>
-<img src="imagen/imagen3.png" style="width:392px;height:54px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen3.png)
 
 Después, por motivos de seguridad, se realiza una condición donde se verifique que
 los valores de tamaño  
@@ -128,19 +117,11 @@ los valores de tamaño
 se puede calcular los valores de K, si no,  
  despliega un mensaje.
 
- <table>
- <center>
- <img src="imagen/imagen4.png" style="width:604px;height:143px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen4.png)
 
 ►mi_interpolacion
 
-<table>
-<center>
-<img src="imagen/imagen5.png" style="width:604px;height:40px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen5.png)
 
 En esta función se realiza la interpolación de las coordenadas de la ruta a tomar, así
 como el cálculo de la    
@@ -173,20 +154,12 @@ si lo afectarán sin la necesidad de realizar un retorno. En C al mandar un arre
 
 ● sd[ ]: Aquí se almacenan los valores de la segunda derivada.
 
-<table>
-<center>
-<img src="imagen/imagen6.png" style="width:400px;height:85px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen6.png)
 
 Después dentro de un ciclo se realiza el proceso de sacar la interpolación y las
 derivadas del vector D[ ].
 
-<table>
-<center>
-<img src="imagen/imagen7.png" style="width:626px;height:403px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen7.png)
 
 Al final de la función solamente se retorna el valor de j, donde este es un contador
 para almacenar el número de datos almacenados en los arreglos y así saber el
@@ -201,53 +174,33 @@ cambio en la inicialización de la variable b de 1 a 0;
  Lo que nos entrega vectores más
 grandes, permitiéndonos tener en el resultado final curvas más suaves.
 
-<table>
-<center>
-<img src="imagen/imagen8.png" style="width:207px;height:50px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen8.png)
 
 -Derivada
 
 Esta función realiza la primera derivada de la función. Los cambios hechos en el
 traspaso de Matlab a C fueron casi nulos.
 
-<table>
-<center>
-<img src="imagen/imagen9.png" style="width:603px;height:319px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen9.png)
 
 -Segunda derivada
 
 De igual forma que en la función de la primera derivada, el cambio que se realizó fue
 casi nulo quedando de la siguiente forma.
 
-<table>
-<center>
-<img src="imagen/imagen10real.png" style="width:602px;height:235px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen10real.png)
 
 -set_K
 
 En esta función se realiza el cálculo del vector K establecido en la función Interpolar
 por motivos de que la función no se extendiera demasiado.
 
-<table>
-<center>
-<img src="imagen/imagen10.png" style="width:574px;height:47px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen10.png)
 
 Recibiendo como parámetros las derivadas de (x,y), el tamaño de los vectores y el
 puntero del vector K.
 
-<table>
-<center>
-<img src="imagen/imagen11.png" style="width:600px;height:227px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen11.png)
 
 -fill_array
 
@@ -256,11 +209,7 @@ requiere que sus valores sean incrementos de 1 en 1.
 Esta función recibe el vector, el inicio y el fin de los datos con los que se va a
 rellenar.
 
-<table>
-<center>
-<img src="imagen/imagen12.png" style="width:303px;height:158px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen12.png)
 
 -printArrI y printArrF
 
@@ -270,17 +219,9 @@ valores entero (int) y la otra de
 valores flotantes (float),
 Recibiendo como parámetros el vector y su tamaño.
 
-<table>
-<center>
-<img src="imagen/imagen13.png" style="width:377px;height:143px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen13.png)
 
-<table>
-<center>
-<img src="imagen/imagen14.png" style="width:375px;height:148px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen14.png)
 
 ►Desarrollo gráfico
 
@@ -313,11 +254,7 @@ necesarias en todo el proceso. Se utiliza una constante llamada MAX2, la cual ti
  valor de 500; esto es para crear vectores grandes, ya que en C no se pueden crear
 vectores con un tamaño dinámico.
 
-<table>
-<center>
-<img src="imagen/imagen15.png" style="width:321px;height:90px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen15.png)
 
 Se crearon dos vectores de tipo entero con un tamaño de la constante MAXP para
 contener las coordenadas X, Y que el usuario ingrese:
@@ -349,30 +286,18 @@ de las variables locales) se abre la
  ventana gráfica con una dimensión de 600x600
 pixeles.
 
-<table>
-<center>
-<img src="imagen/imagen16.png" style="width:291px;height:47px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen16.png)
 
 Después se llama a la función plano para trazar los ejes del plano X, Y y se ingresan
 los puntos con el ratón (mouse) en   
 el plano por el usuario.
 
-<table>
-<center>
-<img src="imagen/imagen17.png" style="width:361px;height:71px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen17.png)
 
 Después de haber ingresado los puntos se realiza la interpolación, haciendo el
 llamado a la función Interpolar de la librería interpolacion .h
 
-<table>
-<center>
-<img src="imagen/imagen18.png" style="width:454px;height:40px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen18.png)
 
 Una vez calculado esto dentro del programa, se tiene una función getch() para
 generar una pausa antes de mostrar el   
@@ -381,11 +306,7 @@ cualquier tecla en el teclado para continuar y visualizar el resultado de la
 interpolación. Para esto se vuelve a trazar el plano y se llama a la función trazar2
 para graficar el resultado.
 
-<table>
-<center>
-<img src="imagen/imagen19.png" style="width:304px;height:76px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen19.png)
 
 Y por último, se cierra la ventana gráfica con la función closegraph() y termina el
 programa.
@@ -397,11 +318,7 @@ usuario, Almacenando estos valores
 en los vectores que recibe como parámetros X[
 ], Y[ ], con un límite de puntos definido por el parámetro num_points.
 
-<table>
-<center>
-<img src="imagen/imagen20.png" style="width:330px;height:44px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen20.png)
 
 Dentro de esta función se utiliza un tipo de dato llamado POINT de la librería
 graphics.h. Los objetos que son de este tipo   
@@ -415,17 +332,9 @@ para de esta forma
 almacenar esas coordenadas en los vectores X, Y y se dibuja un punto en la
 posición.
 
-<table>
-<center>
-<img src="imagen/imagen21.png" style="width:501px;height:306px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen21.png)
 
-<table>
-<center>
-<img src="imagen/imagen22.png" style="width:390px;height:434px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen22.png)
 
 ►plano
 
@@ -439,33 +348,17 @@ línea hasta el máximo del eje Y. Teniendo en cuenta que la pantalla es de 600x
 pixeles la,  
 mitad es de 300 pixeles y el máximo es de 600 pixeles.
 
-<table>
-<center>
-<img src="imagen/imagen23.png" style="width:125px;height:53px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen23.png)
 
 Para el eje X se usó la misma dinámica, pero al revés. Moviendo el origen a la mitad
 del eje Y (300 pixeles) y trazando la línea  
  hasta el máximo del eje X (600 píxeles).
 
- <table>
- <center>
- <img src="imagen/imagen24.png" style="width:120px;height:54px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen24.png)
 
- <table>
- <center>
- <img src="imagen/imagen25.png" style="width:341px;height:157px">
- </center>
- </table>
+ ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen25.png)
 
- <table>
- <center>
- <img src="imagen/imagen26.png" style="width:361px;height:400px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen26.png)
 
  ►trazar
 
@@ -474,11 +367,7 @@ del eje Y (300 pixeles) y trazando la línea
   y el orden de una mejor manera; Recibiendo de
  parámetros los vectores con las coordenadas X, Y y el número de puntos.
 
- <table>
- <center>
- <img src="imagen/imagen27.png" style="width:327px;height:45px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen27.png)
 
  La función recibe las coordenadas y el número de puntos; y por medio de un ciclo va
  dibujando líneas del punto uno al   
@@ -488,11 +377,7 @@ del eje Y (300 pixeles) y trazando la línea
  un número de entero (int) a una cadena (char) para poder imprimirlo en la pantalla de
  la siguiente manera:
 
- <table>
- <center>
- <img src="imagen/imagen28.png" style="width:214px;height:32px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen28.png)
 
  La función sprintf() guarda el valor de i en la variable n que es de tipo cadena (char)
  y con la función outtextxy() se  
@@ -501,17 +386,9 @@ del eje Y (300 pixeles) y trazando la línea
  se encima en el
  trazado de la línea.
 
- <table>
- <center>
- <img src="imagen/imagen29.png" style="width:321px;height:188px">
- </center>
- </table>
+ ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen29.png)
 
- <table>
- <center>
- <img src="imagen/imagen30.png" style="width:362px;height:402px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen30.png)
 
 ►trazar2
 
@@ -520,28 +397,16 @@ con las coordenadas X y Y, y el
 número de puntos que son. Pero en este caso
 recibe vectores de tipo flotante que son el resultado de la interpolación.
 
-<table>
-<center>
-<img src="imagen/imagen31.png" style="width:362px;height:36px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen31.png)
 
 En este caso la función solamente graficara los puntos sin marcar el número del
 punto, ya que aquí crecen demasiado,  
  trazando las líneas de un punto al siguiente y
 mostrando una gráfica con curvas más suaves.
 
-<table>
-<center>
-<img src="imagen/imagen32.png" style="width:355px;height:193px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen32.png)
 
-<table>
-<center>
-<img src="imagen/imagen33.png" style="width:371px;height:411px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen33.png)
 
 ►►Utilizar el proyecto
 
@@ -562,11 +427,7 @@ trabajo del desarrollador, como qué archivos
 estaban ubicados y usado para restaurar el diseño del área de trabajo para el
 proyecto.
 
-<table>
-<center>
-<img src="imagen/imagen34.png" style="width:580px;height:122px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen34.png)
 
 ►►Problemas
 
@@ -579,17 +440,9 @@ comparación a la versión anterior, pero sigue sin entregar vectores con el mis
 tamaño de los de Matlab, entregando en C con 31 puntos en el plano vectores con
 334 valores y en Matlab con 341 valores.
 
-<table>
-<center>
-<img src="imagen/imagen35.png" style="width:214px;height:34px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen35.png)
 
-<table>
-<center>
-<img src="imagen/imagen36.png" style="width:252px;height:67px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen36.png)
 
 El tamaño de los vectores se cambió a 0, debido a que en Matlab los vectores inician en
 1 y en C en 0. Por lo que al   
@@ -604,33 +457,17 @@ lo que se procedió a analizar el número de repeticiones del
 que el número de repeticiones de este si varía entre ambos programas, entregándonos  
 los siguientes resultados por iteración:
 
-<table>
-<center>
-<img src="imagen/imagen37a.png" style="width:69px;height:121px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen37a.png)
 
-<table>
-<center>
-<img src="imagen/imagen37b.png" style="width:102px;height:14px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen37b.png)
 
-<table>
-<center>
-<img src="imagen/imagen38.png" style="width:485px;height:38px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen38.png)
 
 Se puede observar que en C se realiza una iteración menos en ciertas ocasiones y en
 la última 2 menos. Por lo cual se  
  analizaron los datos del segundo ciclo.
 
- <table>
- <center>
- <img src="imagen/imagen39.png" style="width:624px;height:252px">
- </center>
- </table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen39.png)
 
 Incremento real:
 
@@ -638,19 +475,11 @@ En esta variable el resultado es igual en ambos casos.
 
 Incremento real en C:
 
-<table>
-<center>
-<img src="imagen/imagen40.png" style="width:169px;height:16px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen40.png)
 
 Incremento real en Matlab:
 
-<table>
-<center>
-<img src="imagen/imagen41.png" style="width:361px;height:22px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen41.png)
 
 Valores de Z:
 
@@ -658,17 +487,9 @@ Los valores que toma el segundo ciclo en la función mi_interpolacion si present
 distintos, lo que hace que   
 los resultados entre ambos programas varíen.
 
-<table>
-<center>
-<img src="imagen/imagen42.png" style="width:193px;height:146px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen42.png)
 
-<table>
-<center>
-<img src="imagen/imagen43.png" style="width:605px;height:72px">
-</center>
-</table>
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-dev-c-c-/master/imagen/imagen43.png)
 
 Como se puede ver los valores no son muy lejanos, pero a pesar de que en C la
 variable z es del tipo flotante esta no  
